@@ -4,5 +4,5 @@ Welcome to the PyBERT wiki!
 
 ## Wiki Contents
 * [Instant Gratification](instant_gratification)
-* FAQ
+* [FAQ](pybert_faq)
 * [Source Code](https://github.com/capn-freako/PyBERT)
