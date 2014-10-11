@@ -1,1 +1,1 @@
-![screen_shot](screen_shot.png)
+![screen_shot](https://github.com/capn-freako/PyBERT/blob/master/pybert/screen_shot.png)
