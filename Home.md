@@ -6,3 +6,4 @@ Welcome to the PyBERT wiki!
 * [Instant Gratification](instant_gratification)
 * [FAQ](pybert_faq)
 * [Source Code](https://github.com/capn-freako/PyBERT)
+* [Screen Shot](screen_shot)
