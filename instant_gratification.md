@@ -1,7 +1,7 @@
 # Instant Gratification
 In order to get PyBERT up and running on your machine, right now, do this:
 
-1. If you haven't already, [install the Anaconda Python Distribution]("http://continuum.io/downloads target=new").
+1. If you haven't already, [install the Anaconda Python Distribution]("http://continuum.io/downloads").
 2. Execute the following commands from your favorite command prompt/shell:
 
     * easy_install PyBERT
