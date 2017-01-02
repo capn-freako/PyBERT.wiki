@@ -1,6 +1,6 @@
 Welcome to the PyBERT wiki!
 
-**NEW: v2.0.0 released, which supports IBIS-AMI models! Please, help test this. Thanks! :)**
+**NEW: v2.0.1 released, which supports IBIS-AMI models! Please, help test this. Thanks! :)**
 
 [PyBERT](https://pypi.python.org/pypi/PyBERT) is a serial communication link [bit error rate tester (BERT)](http://en.wikipedia.org/wiki/Bit_error_rate#Bit_error_rate_tester) simulator with a graphical user interface (GUI), written in [Python](https://www.python.org) and making use of the [Enthought Traits/UI](http://code.enthought.com/projects/traits_ui/) packages. It is intended to give students, hobbyists, and curious engineers the ability to play with [serial communication](http://en.wikipedia.org/wiki/Serial_communication) link design concepts. It is _not_ intended as a mission critical tool for use by professional serial communication link designers. There are much better tools available for that purpose.
 
