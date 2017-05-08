@@ -1,6 +1,6 @@
 Welcome to the PyBERT wiki!
 
-**NEW: v2.0.5 released, which cleans up some IBIS-AMI related issues, and adds selectability of number of DFE taps to optimizer. Please, help test this. Thanks! :)**
+**NEW: v2.1.0 released, which fixes the co-optimizer behavior and adds the ability to save/load configurations. Please, help test this. Thanks! :)**
 
 [PyBERT](https://pypi.python.org/pypi/PyBERT) is a serial communication link [bit error rate tester (BERT)](http://en.wikipedia.org/wiki/Bit_error_rate#Bit_error_rate_tester) simulator with a graphical user interface (GUI), written in [Python](https://www.python.org) and making use of the [Enthought Traits/UI](http://code.enthought.com/projects/traits_ui/) packages. It is intended to give students, hobbyists, and curious engineers the ability to play with [serial communication](http://en.wikipedia.org/wiki/Serial_communication) link design concepts. It is _not_ intended as a mission critical tool for use by professional serial communication link designers. There are much better tools available for that purpose.
 
