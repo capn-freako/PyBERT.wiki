@@ -47,7 +47,7 @@ In order to get PyBERT up and running on your machine, right now, do this:
     * conda create -n pybert32
 
 1. Activate the 64-bit environment:
-    * unset CONDA_FORCE_32BIT
+    * set CONDA_FORCE_32BIT=
     * activate pybert64
 
 1. Install _PyBERT_ into the 64-bit environment, and test:
@@ -65,6 +65,6 @@ In order to get PyBERT up and running on your machine, right now, do this:
 
 1. Deactivate the 32-bit environment (only when you're done running 32-bit models in PyBERT, obviously):
     * deactivate
-    * unset CONDA_FORCE_32BIT
+    * set CONDA_FORCE_32BIT=
 
 __Any trouble with above instructions, please, send Anaconda command prompt full window screen shot to: "David Banas <capn.freako@gmail.com>".__
