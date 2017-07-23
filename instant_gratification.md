@@ -10,6 +10,8 @@ In order to get PyBERT up and running on your machine, right now, do this:
 
 **Note: I'm assuming you're working at a _Bash_, or _Sh_, prompt. If you're using _Csh_, please, make the necessary translations to the following commands.**
 
+**Note: If you're installing into MacOS X, skip steps 4 thru 6. MacOS X doesn't currently support 32-bit models.**
+
 1. Create two custom Anaconda environments: one for 32-bit IBIS-AMI models, and one for 64-bit models:
     * conda create -n pybert64
     * CONDA_FORCE_32BIT=1 conda create -n pybert32
