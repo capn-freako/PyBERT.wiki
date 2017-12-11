@@ -22,7 +22,7 @@ In order to get PyBERT up and running on your machine, right now, do this:
 1. Install _PyBERT_ into the 64-bit environment, and test:
 
     * conda install -c dbanas pybert
-    * python -m pybert
+    * pybert
 
 1. Activate the 32-bit environment:
     * export CONDA_FORCE_32BIT=1
@@ -31,7 +31,7 @@ In order to get PyBERT up and running on your machine, right now, do this:
 1. Install _PyBERT_ into the 32-bit environment, and test:
 
     * conda install -c dbanas pybert
-    * python -m pybert
+    * pybert
 
 1. Deactivate the 32-bit environment (only when you're done running 32-bit models in PyBERT, obviously):
     * source deactivate
@@ -53,7 +53,7 @@ In order to get PyBERT up and running on your machine, right now, do this:
 1. Install _PyBERT_ into the 64-bit environment, and test:
 
     * conda install -c dbanas pybert
-    * python -m pybert
+    * pybert
 
 1. Activate the 32-bit environment:
     * set CONDA_FORCE_32BIT=1
@@ -61,7 +61,7 @@ In order to get PyBERT up and running on your machine, right now, do this:
 
 1. Install _PyBERT_ into the 32-bit environment, and test:
     * conda install -c dbanas pybert
-    * python -m pybert
+    * pybert
 
 1. Deactivate the 32-bit environment (only when you're done running 32-bit models in PyBERT, obviously):
     * deactivate
