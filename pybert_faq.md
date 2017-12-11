@@ -13,20 +13,21 @@ Serial communication links are becoming more ubiquitous in electronic system des
 Because I was proficient in it, because the Traits/UI package is a wonderfully convenient tool for wrapping a GUI around a numerical model, and because, in conjunction with the NumPy and SciPy libraries, Python makes an excellent numerical modeling tool, easily qualifying as a MATLAB substitute and, perhaps, even going beyond MATLAB, due to its inclusion of more modern programming concepts and constructs.
 
 ## How can I help?
-There's plenty to do for the Python coder interested in joining this effort! 
-v0.1 is very preliminary. Here are just some of the missing features:
+There's plenty to do for the Python coder interested in joining this effort!  
+Check the [current issues list](https://github.com/capn-freako/PyBERT/issues) for something that interests you.  
+Then, follow these steps to make your first contribution:
 
-* Tx pre-emphasis
-* Rx continuous time linear equalization (CTLE)
-* Dual Dirac tail fitting for more accurate Rj estimation.
-* Bathtub curve and eye contour plotting.
-
-The list continues. I'll create official GitHub issues for these and more, soon, in hopes that we'll get enough people interested that we actually need to proceed in some semblance of an orderly manner. ;-)
+1. Fork your own copy of this repository, on GitHub.
+1. Clone your new fork, on your working machine.
+1. Fix the issue and test your fix.
+1. Push your code changes to your GitHub fork.
+1. Send me a _Pull Request_.
 
 Thanks for your interest in helping out!
 
 ## How to zoom?
-Many of the plots allow zooming, in order to give a closer look at a particular region of the plotted data. In order to zoom a particular plot:
+Many of the plots allow zooming, in order to give a closer look at a particular region of the plotted data.  
+In order to zoom a particular plot:
 
 * Click your mouse pointer somewhere inside the plot you want to zoom.
 * Type the 'z' key.
