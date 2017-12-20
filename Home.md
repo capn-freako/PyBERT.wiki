@@ -1,3 +1,8 @@
+[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/version.svg)](https://anaconda.org/dbanas/pybert)
+[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/license.svg)](https://anaconda.org/dbanas/pybert)
+[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/downloads.svg)](https://anaconda.org/dbanas/pybert)
+[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/installer/conda.svg)](https://conda.anaconda.org/dbanas)
+
 Welcome to the PyBERT wiki!
 
 **NEW: v2.3.1 released, which fixes the following issues:**
@@ -15,8 +20,3 @@ Welcome to the PyBERT wiki!
 * [FAQ](pybert_faq)
 * [Source Code](https://github.com/capn-freako/PyBERT)
 * [Screen Shot](screen_shot)
-
-[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/version.svg)](https://anaconda.org/dbanas/pybert)
-[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/license.svg)](https://anaconda.org/dbanas/pybert)
-[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/downloads.svg)](https://anaconda.org/dbanas/pybert)
-[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/installer/conda.svg)](https://conda.anaconda.org/dbanas)
