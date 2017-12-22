@@ -5,6 +5,7 @@
 1. [How can I help?](#how-can-i-help)
 1. [How do I zoom in on the plots?](#how-to-zoom)
 1. [How do I find quick help for configuration values?](#configuration-quick-tips)
+1. [Where can I find documentation of the source code and API?](#source-code-docs)
 
 ## Why PyBERT?
 Serial communication links are becoming more ubiquitous in electronic system designs at an astonishing rate. Yet, few tools are available for the analysis of such links, and those that are tend to be fairly expensive, certainly beyond the financial means of the average student/hobbyist. I wanted to release a tool into the public domain, which would bring, at least, the fundamental concepts involved in serial communication link design to anyone wishing to explore them, regardless of financial means or professional access.
@@ -37,3 +38,24 @@ You will notice that some pairs of plots have their horizontal axes updated toge
 
 ## Configuration quick tips
 All configuration value entry fields offer "quick tips" on the meaning of that particular configuration parameter. In order to view this help text, hover your mouse pointer over the user data entry field for the parameter of interest for a few seconds.
+
+## Source Code Docs
+Source code and API documentation is distributed, as part of the standard _conda_ installation, in HTML form.
+To view this documentation, first identify the root directory of your *pybert* installation, using this command:
+
+    python -c 'import pybert; print(pybert.__file__)'
+
+(Note that there are 2 underscores both before and after the word, "file.")
+
+On my machine this yields:
+
+    (pybert64) Davids-Air-2:Projects dbanas$ python -c 'import pybert; print(pybert.__file__)'  
+    /Users/dbanas/anaconda/envs/pybert64/lib/python2.7/site-packages/pybert/__init__.pyc
+
+Then open the file `<root>/doc/_build/html/index.html` in your browser, where `<root>` is the directory containing the `__init__.pyc` file, which you discovered, above. So, for instance, on my machine I open this file:
+
+    /Users/dbanas/anaconda/envs/pybert64/lib/python2.7/site-packages/pybert/doc/_build/html/index.html
+
+When you do this, you should see something that looks like this:
+
+![Source Docs Screen Shot](src_doc_scrn_sht.png)
