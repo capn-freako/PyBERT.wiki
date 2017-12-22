@@ -58,4 +58,4 @@ Then open the file `<root>/doc/_build/html/index.html` in your browser, where `<
 
 When you do this, you should see something that looks like this:
 
-![Source Docs Screen Shot](src_doc_scrn_sht.png)
+![Source Docs Screen Shot](https://github.com/capn-freako/PyBERT/blob/master/pybert/doc/src_docs_scrn_sht.png)
