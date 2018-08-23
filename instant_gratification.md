@@ -1,7 +1,7 @@
 # Instant Gratification
 In order to get PyBERT up and running on your machine, right now, do this:
 
-1. If you haven't already, [install the Anaconda Python Distribution](http://continuum.io/downloads).  
+1. If you haven't already, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
 **Note: Select Python v2.7 and select 32 vs. 64 bit, to _match your OS_. Do _not_ make your 32/64-bit decision, based on the particular IBIS-AMI models you intend to run in PyBERT. That difference is handled, via the creation of custom Anaconda _environments_, below.**
 
 **Note: I assume, here, that you've installed the 64-bit version of Anaconda, because that is by far the most common scenario. If you're working with a 32-bit OS and have installed the 32-bit version of Anaconda, give the steps, below, a try and contact me, if things don't work right. I'll try to help you get up and running.**
