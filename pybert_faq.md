@@ -6,6 +6,7 @@
 1. [How do I zoom in on the plots?](#how-to-zoom)
 1. [How do I find quick help for configuration values?](#configuration-quick-tips)
 1. [Where can I find documentation of the source code and API?](#source-code-docs)
+1. [Why is performance so terrible when I import a Touchstone file with very low fmin?](#low-fmin-touchstone)
 
 ## Why PyBERT?
 Serial communication links are becoming more ubiquitous in electronic system designs at an astonishing rate. Yet, few tools are available for the analysis of such links, and those that are tend to be fairly expensive, certainly beyond the financial means of the average student/hobbyist. I wanted to release a tool into the public domain, which would bring, at least, the fundamental concepts involved in serial communication link design to anyone wishing to explore them, regardless of financial means or professional access.
@@ -59,3 +60,12 @@ Then open the file `<root>/doc/_build/html/index.html` in your browser, where `<
 When you do this, you should see something that looks like this:
 
 ![Source Docs Screen Shot](https://github.com/capn-freako/PyBERT/blob/master/pybert/doc/src_docs_scrn_sht.png)
+
+## Low Fmin Touchstone
+
+PyBERT isn't very sophisticated about how it chooses the frequency step in the channel frequency response vector it assembles, when importing a Touchstone channel description file.
+In fact, it simply uses the lowest non-zero frequency value found in the Touchstone data as the frequency step.
+Therefore, even if your original Touchstone data is not all that voluminous, you can end up with a huge frequency response vector, if you send in Touchstone data with a very low minimum frequency.
+**And this adversely affects performance in the extreme!**
+
+You should really consider whether you actually need frequency data below 10 MHz in any Touchstone files you intend for use w/ PyBERT.
