@@ -5,11 +5,15 @@
 
 Welcome to the PyBERT wiki!
 
-**NEW: v2.4.1 released, which fixes the following issues:**
+**NEW: v2.4.2 released, which fixes the following issues:**
 
-- #38 - Optional zero padding and windowing of Touchstone data before converting to the time domain.
+- The GUI has been rearranged, so as to fit within standard 768-pixel height screens.
 
-- #39 - Source code / API documentation brought up to date.
+- I've addressed and issue reported by Dennis Han (Thanks, Dennis!), re: importing Touchstone files with very low f_min was _extremely_ slow.
+
+    Note that, in such cases, it is _very_ important to limit the extent of the impulse response!
+    And, even then, performance is nowhere near what we typically expect.
+    It is worth considering whether you really need to go below 10 MHz in your Touchstone data.
 
 [PyBERT](https://pypi.python.org/pypi/PyBERT) is a serial communication link [bit error rate tester (BERT)](http://en.wikipedia.org/wiki/Bit_error_rate#Bit_error_rate_tester) simulator with a graphical user interface (GUI), written in [Python](https://www.python.org) and making use of the [Enthought Traits/UI](http://code.enthought.com/projects/traits_ui/) packages. It is intended to give students, hobbyists, and curious engineers the ability to play with [serial communication](http://en.wikipedia.org/wiki/Serial_communication) link design concepts. It is _not_ intended as a mission critical tool for use by professional serial communication link designers. There are much better tools available for that purpose.
 
