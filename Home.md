@@ -5,9 +5,15 @@
 
 Welcome to the PyBERT wiki!
 
-**NEW: v2.4.2 released, which fixes the following issues:**
+**NEW: v2.4.4 released, which fixes the following issues:**
 
-- The GUI has been rearranged, so as to fit within standard 768-pixel height screens.
+- Fixes the infamous kiwisolver omission.
+
+- Adds a user-configurable fstep parameter to the GUI, so that the user may control the frequency step used in generating the channel H(f), when importing channel description Touchstone files.
+
+    This was causing extremely poor performance, when importing a Touchstone file with very low minimum frequency.- The GUI has been rearranged, so as to fit within standard 768-pixel height screens.
+
+*Fixed in v2.4.2:*
 
 - I've addressed and issue reported by Dennis Han (Thanks, Dennis!), re: importing Touchstone files with very low f_min was _extremely_ slow.
 
