@@ -17,7 +17,7 @@ In order to get PyBERT up and running on your machine, right now, do this:
     * CONDA_FORCE_32BIT=1 conda create -n pybert32
 
 1. Activate the 64-bit environment:
-    * source activate pybert64
+    * conda activate pybert64
 
 1. Install _PyBERT_ into the 64-bit environment, and test:
 
