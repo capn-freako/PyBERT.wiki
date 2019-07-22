@@ -2,7 +2,7 @@
 In order to get PyBERT up and running on your machine, right now, do this:
 
 1. If you haven't already, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
-**Note: Select Python v2.7 and select 32 vs. 64 bit, to _match your OS_. Do _not_ make your 32/64-bit decision, based on the particular IBIS-AMI models you intend to run in PyBERT. That difference is handled, via the creation of custom Anaconda _environments_, below.**
+**Note: Select Python v3.7 and select 32 vs. 64 bit, to _match your OS_. Do _not_ make your 32/64-bit decision, based on the particular IBIS-AMI models you intend to run in PyBERT. That difference is handled, via the creation of custom Anaconda _environments_, below.**
 
 **Note: I assume, here, that you've installed the 64-bit version of Anaconda, because that is by far the most common scenario. If you're working with a 32-bit OS and have installed the 32-bit version of Anaconda, give the steps, below, a try and contact me, if things don't work right. I'll try to help you get up and running.**
 
@@ -21,20 +21,20 @@ In order to get PyBERT up and running on your machine, right now, do this:
 
 1. Install _PyBERT_ into the 64-bit environment, and test:
 
-    * conda install -c dbanas pybert
+    * conda install -c dbanas -c defaults -c conda-forge pybert
     * pybert
 
 1. Activate the 32-bit environment:
     * export CONDA_FORCE_32BIT=1
-    * source activate pybert32
+    * conda activate pybert32
 
 1. Install _PyBERT_ into the 32-bit environment, and test:
 
-    * conda install -c dbanas pybert
+    * conda install -c dbanas -c defaults -c conda-forge pybert
     * pybert
 
 1. Deactivate the 32-bit environment (only when you're done running 32-bit models in PyBERT, obviously):
-    * source deactivate
+    * conda deactivate
     * unset CONDA_FORCE_32BIT
 
 ## Windows:
@@ -48,23 +48,23 @@ In order to get PyBERT up and running on your machine, right now, do this:
 
 1. Activate the 64-bit environment:
     * set CONDA_FORCE_32BIT=
-    * activate pybert64
+    * conda activate pybert64
 
 1. Install _PyBERT_ into the 64-bit environment, and test:
 
-    * conda install -c dbanas pybert
+    * conda install -c dbanas -c defaults -c conda-forge pybert
     * pybert
 
 1. Activate the 32-bit environment:
     * set CONDA_FORCE_32BIT=1
-    * activate pybert32
+    * conda activate pybert32
 
 1. Install _PyBERT_ into the 32-bit environment, and test:
-    * conda install -c dbanas pybert
+    * conda install -c dbanas -c defaults -c conda-forge pybert
     * pybert
 
 1. Deactivate the 32-bit environment (only when you're done running 32-bit models in PyBERT, obviously):
-    * deactivate
+    * conda deactivate
     * set CONDA_FORCE_32BIT=
 
 __Any trouble with above instructions, please, send Anaconda command prompt full window screen shot to: "David Banas <capn.freako@gmail.com>".__
