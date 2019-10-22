@@ -28,11 +28,15 @@ If you wish to install PyBERT in a way that allows you to see immediate feedback
 
         ![GitHub Screen Shot Showing Fork Icon](img/click_fork.png)
 
-    1. From _your new fork_ of PyBERT, clone, or download, to your working machine:
+    1. From _your new fork_ of PyBERT, clone, or download, to your working machine, by clicking where shown:
 
         ![GitHub Screen Shot Showing Clone Icon](img/click_clone.png)
 
-1. From the same Anaconda command prompt you used, above, to create and activate the _pybert-dev_ environment, execute the command:
+        and entering the following command:
+
+        `git clone <PASTE>`
+
+1. From the same Anaconda command prompt you used, above, to create and activate the _pybert-dev_ environment, move into the newly created _PyBERT_ directory and execute the command:
 
     `conda develop .`
 
