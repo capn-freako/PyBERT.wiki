@@ -1,1 +1,0 @@
-![screen_shot](https://github.com/capn-freako/PyBERT/blob/master/pybert/screen_shot.png)
