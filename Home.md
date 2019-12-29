@@ -16,4 +16,3 @@ Welcome to the PyBERT wiki!
 * [Developer Installation Instructions](dev_install)
 * [FAQ](pybert_faq)
 * [Source Code](https://github.com/capn-freako/PyBERT)
-* [Screen Shot](screen_shot)
