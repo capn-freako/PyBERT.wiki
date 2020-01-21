@@ -9,6 +9,10 @@ In order to get PyBERT up and running on your machine, _right now_, do this:
 1. If you haven't already, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
 **Note: Select Python v3.7 64-bit.**
 
+1. Launch the _Anaconda Command Prompt_ application.
+
+    **Note: Do NOT use the Windows command prompt!**
+
 1. Create a custom Anaconda environment:
     * `conda create -n pybert`
 
