@@ -14,7 +14,7 @@ If you wish to install PyBERT in a way that allows you to see immediate feedback
 1. If you haven't already, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
 **Note: Select Python v3.7 64 bit.**
 
-1. Create and activate a custom Anaconda environment:
+1. Launch the *Anaconda Command Prompt* and create and activate a custom Anaconda environment:
     * `conda create -n pybert-dev`
     * `conda activate pybert-dev`
 
