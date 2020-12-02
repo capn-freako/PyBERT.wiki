@@ -1,6 +1,6 @@
 # Instant Gratification
 
-**Note: 32-bit support has been removed from PyBERT with the move to Python-3.**
+**Note: 32-bit support has been _removed_ from PyBERT with the move to Python-3.**
 
 **Note: The instructions for _Windows_ are now the same as for _Linux_/_MacOS_.**
 
