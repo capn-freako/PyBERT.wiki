@@ -12,7 +12,7 @@ If you are a user, who does not intend to modify the PyBERT source code, back up
 If you wish to install PyBERT in a way that allows you to see immediate feedback to any changes you make to the PyBERT source code, follow these steps:
 
 1. If you haven't already, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
-**Note: Select Python v3.7 64 bit.**
+**Note: Select Python v3.x 64 bit.**
 
 1. Launch the *Anaconda Command Prompt* and create and activate a custom Anaconda environment:
     * `conda create -n pybert-dev`
