@@ -12,9 +12,9 @@ If you are a user, who does not intend to modify the PyBERT source code, back up
 If you wish to install PyBERT in a way that allows you to see immediate feedback to any changes you make to the PyBERT source code, follow these steps:
 
 1. If you haven't already, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
-**Note: Select Python v3.7 64 bit.**
+**Note: Select Python v3.x 64 bit.**
 
-1. Create and activate a custom Anaconda environment:
+1. Launch the *Anaconda Command Prompt* and create and activate a custom Anaconda environment:
     * `conda create -n pybert-dev`
     * `conda activate pybert-dev`
 
@@ -48,3 +48,16 @@ If you wish to install PyBERT in a way that allows you to see immediate feedback
 
 You are now ready to begin changing the PyBERT source code and testing those changes.
 Of course, you must quit and restart PyBERT, after making a source code change, in order to see its effects.
+
+## Installing PyAMI in _Development_ mode.
+
+If you also wish to install _PyAMI_ in development mode, enter the following commands from the same _Anaconda Command Prompt_ from within the _PyBERT_ directory:
+
+1. `git submodule update --init PyAMI/`
+1. `conda uninstall --force pyibis-ami`
+1. `conda develop .\PyAMI\`
+1. `python -c "import pyibisami as dut; print(dut.__file__)"`
+
+In response to the last command, you should see something like:
+
+`C:\Users\capnf\Documents\GitHub\PyBERT\PyAMI\pyibisami\__init__.py`
