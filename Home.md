@@ -7,7 +7,7 @@ Welcome to the PyBERT wiki!
 
 ![Head Shot Collage](img/collage.jpg)
 
-**NEW: [v3.5.2 released](https://github.com/capn-freako/PyBERT/releases/tag/3.5.2), which improves on-die S-parameter handling and fixes an `enable` breakage caused by an update to v3.0 of the `pyparsing` package.**
+**NEW: [v3.5.3 released](https://github.com/capn-freako/PyBERT/releases/tag/3.5.3), which further improves on-die S-parameter handling.**
 
 [PyBERT](https://pypi.python.org/pypi/PyBERT) is a serial communication link [bit error rate tester (BERT)](http://en.wikipedia.org/wiki/Bit_error_rate#Bit_error_rate_tester) simulator with a graphical user interface (GUI), written in [Python](https://www.python.org) and making use of the [Enthought Traits/UI](http://code.enthought.com/projects/traits_ui/) packages. It is intended to give students, hobbyists, and curious engineers the ability to play with [serial communication](http://en.wikipedia.org/wiki/Serial_communication) link design concepts. It is _not_ intended as a mission critical tool for use by professional serial communication link designers. There are much better tools available for that purpose.
 
