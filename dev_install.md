@@ -55,7 +55,7 @@ If you also wish to install _PyAMI_ in development mode, enter the following com
 
 1. `git submodule update --init PyAMI/`
 1. `conda uninstall --force pyibis-ami`
-1. `conda develop .\PyAMI\`
+1. `conda develop ./PyAMI/`
 1. `python -c "import pyibisami as dut; print(dut.__file__)"`
 
 In response to the last command, you should see something like:
