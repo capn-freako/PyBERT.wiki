@@ -1,17 +1,11 @@
-# Instant Gratification
+# Installation and Setup
 
-**Note: 32-bit support has been _removed_ from PyBERT with the move to Python-3.**
+**Note: The instructions for _Windows_/_Linux_/_MacOS_ are all the same.**
 
-**Note: The instructions for _Windows_ are now the same as for _Linux_/_MacOS_.**
+In order to get PyBERT up and running on your machine:
 
-In order to get PyBERT up and running on your machine, _right now_, do this:
-
-1. If you haven't already, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
-**Note: Select Python v3.x 64-bit.**
-
-1. Launch the _Anaconda Command Prompt_ application.
-
-    **Note: Do NOT use the Windows command prompt!**
+1. If you do not already have anaconda installed, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
+1. After that completes, launch the _Anaconda Command Prompt_ application.  See [Anaconda's Getting Started](https://docs.anaconda.com/anaconda/user-guide/getting-started/#cli-hello) for more detail.  **Note: Do NOT use the Windows command prompt!**
 
 1. Create a custom Anaconda environment:
     * `conda create -n pybert`
@@ -25,3 +19,10 @@ In order to get PyBERT up and running on your machine, _right now_, do this:
     * `pybert`
 
 __Any trouble with above instructions, please send Anaconda command prompt full window screen shot to: "David Banas <capn.freako@gmail.com>".__
+
+## PyPi and Pip Support (Not Suggested)
+
+It is **highly encouraged** that you follow the instructions above and use conda to install the application.  Conda is able to install more performant libraries that are complied specifically for your operating system while pypi has to use a more generic option for some dependencies.  That said pypi packages are uploaded and supported.
+1. [Create a virtualenv and activate it](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments). `python -m venv --prompt pybert`
+2. Install _PyBERT_ into the environment: `pip install PyBERT`
+3. Start the application with `pybert`.
