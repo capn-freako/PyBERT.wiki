@@ -21,3 +21,11 @@ installed via: `pip install pipbert`. (**Note the new Pip package name!**)
 
 Please, send us your numbers and we'll add them to the list.
 :)
+
+## General Notes
+
+1. I'm unable to test under Linux, as the newest version of Python available under WSL2 Ubuntu is 3.6, but we require >=3.8 for both _PyBERT_ and _PyIBIS-AMI_.
+
+1. Windows performance can probably be improved dramatically, by using the `intel-numpy` package.
+However, we've got some versioning tangles that need to be unwrapped. :(
+See [this comment on PR115](https://github.com/capn-freako/PyBERT/pull/115#issuecomment-1366179100).
