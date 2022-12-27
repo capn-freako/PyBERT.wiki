@@ -8,7 +8,7 @@ Here we tabulate the PyBERT performance (Msmpls./min.) observed by different use
 - PyBERT v4.0.0
 - PyIBIS-AMI v4.0.2
 
-installed via: `pip install pybert`.
+installed via: `pip install pipbert`. (**Note the new Pip package name!**)
 
 | Platform          | David Banas                | David Patterson | ? | ? |
 | :---------------- | -------------------------: | --------------: | - | - |
