@@ -14,9 +14,9 @@ installed via: `pip install pipbert`. (**Note the new Pip package name!**)
 | :---------------- | -------------------------------: | --------------: | - | - |
 | MacOS ARM (M1/M2) | (2022 Air M2 16/512GB) 7.5       | - |
 | MacOS Intel       | (2012 Air 4/256GB)     1.7       | (2015 MacBook 2.7Ghz/i5/8GB) 2.9 |
-| Linux             | | | | |
+| Linux             | | - | | |
 | Windows 11        | (Dell XPS 15 7590 32/1024GB) 0.6 | - |
-| Windows 10        |
+| Windows 10        | | (i7-6700k/16GB) 1.1 | 
 | Windows  X        | | - |
 
 Please, send us your numbers and we'll add them to the list.
