@@ -23,6 +23,14 @@ __Any trouble with above instructions, please send Anaconda command prompt full 
 ## PyPi and Pip Support (Not Suggested)
 
 It is **highly encouraged** that you follow the instructions above and use conda to install the application.  Conda is able to install more performant libraries that are compiled specifically for your operating system while pypi has to use a more generic option for some dependencies.  That said pypi packages are uploaded and supported.
+
 1. [Create a virtualenv and activate it](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments). `python -m venv --prompt pybert`
-2. Install [_PyBERT_](https://pypi.org/project/PipBERT/) into the environment: `pip install PipBERT` 
-3. Start the application with `pybert`.
+
+1. Activate the new virtual environment: `source pybert/bin/activate`
+
+1. Install [_PyBERT_](https://pypi.org/project/PipBERT/) into the environment: `pip install PipBERT`
+
+    - **Note the new PyPi package name!**
+    (Someone snuck in and stole "PyBERT" while I was asleep at the switch and has been non-responsive to my requests to give it back. :( )
+
+1. Start the application with `pybert`.
