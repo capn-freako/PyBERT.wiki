@@ -1,14 +1,28 @@
 # Installation and Setup
 
-**Note:** For those w/ new M1/M2 MacBooks: Follow the _Pip/PyPi_ instructions, below.
-You'll get better performance.
+**Note:** These instructions changed significantly with the release of version 4.1.0.
 
-**Note: The instructions for _Windows_/_Linux_/_MacOS_ are all the same.**
+**Note: The instructions for _Windows_/_Linux_/_MacOS_(old & new) are all the same.**
 
-In order to get PyBERT up and running on your (non-M1/M2) machine:
+In order to get PyBERT up and running on your machine _right now_, follow these steps:
 
-1. If you do not already have anaconda installed, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
-1. After that completes, launch the _Anaconda Command Prompt_ application.  See [Anaconda's Getting Started](https://docs.anaconda.com/anaconda/user-guide/getting-started/#cli-hello) for more detail.  **Note: Do NOT use the Windows command prompt!**
+1. If you do not already have _Miniconda_ installed, [install the _Miniconda_ Python Distribution](https://docs.conda.io/en/latest/miniconda.html).
+
+1. After that completes, launch an appropriate command prompt shell with the `base` environment activated.
+
+    How you run an "appropriate command prompt shell with the `base` environment activated" depends on both your platform and the options you selected during _Miniconda_ installation.
+The installer should have given you instructions on getting into this state, in its last few messages.
+The telltale sign that you are correctly configured is seeing: `(base)` somewhere in your command prompt prefix.
+
+1. Install and activate the new _LibMamba_ dependency constraint solver:
+    * `conda install conda-libmamba-solver`
+    * `conda config --set solver libmamba`
+
+    **Note:** It seems to be critical that you do this _first_, immediately after installing _Miniconda_ and _before_ installing anything else. (We don't know why.)
+
+1. Install `conda` build applications:
+    * `conda install conda-build`
+    * `conda install conda-verify`
 
 1. Create a custom Anaconda environment:
     * `conda create -n pybert`
@@ -18,14 +32,14 @@ In order to get PyBERT up and running on your (non-M1/M2) machine:
 
 1. Install _PyBERT_ into the environment, and test:
 
-    * `conda install -c dbanas -c defaults -c conda-forge pybert`
+    * `conda install -c dbanas -c defaults -c conda-forge -c labscript-suite pybert`
     * `pybert`
 
-__Any trouble with above instructions, please send Anaconda command prompt full window screen shot to: "David Banas <capn.freako@gmail.com>".__
+__Any trouble with above instructions, please send command prompt full window screen shot to: "David Banas <capn.freako@gmail.com>".__
 
 ## PyPi and Pip Support (Not Suggested)
 
-**Except in the case of new M1/M2 MacBooks,** it is **highly encouraged** that you follow the instructions above and use `conda` to install _PyBERT_.
+We **strongly encourage** you to follow the instructions above and use `conda` to install _PyBERT_.
 `conda` is able to install more performant libraries that are compiled specifically for your operating system while `pip` has to use a more generic option for some dependencies, resulting in poorer performance.
 That said, _PyPi_ packages are uploaded and supported.
 
