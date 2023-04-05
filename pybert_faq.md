@@ -7,6 +7,7 @@
 1. [How do I find quick help for configuration values?](#configuration-quick-tips)
 1. [Where can I find documentation of the source code and API?](#source-code-docs)
 1. [Why is performance so terrible when I import a Touchstone file with very low fmin?](#low-fmin-touchstone)
+1. [Why the move from _Anaconda_ to _Miniconda_ w/ the v4.1.0 release?](#why-miniconda)
 
 ## Why PyBERT?
 Serial communication links are becoming more ubiquitous in electronic system designs at an astonishing rate. Yet, few tools are available for the analysis of such links, and those that are tend to be fairly expensive, certainly beyond the financial means of the average student/hobbyist. I wanted to release a tool into the public domain, which would bring, at least, the fundamental concepts involved in serial communication link design to anyone wishing to explore them, regardless of financial means or professional access.
@@ -69,3 +70,19 @@ Therefore, even if your original Touchstone data is not all that voluminous, you
 **And this adversely affects performance in the extreme!**
 
 You should really consider whether you actually need frequency data below 10 MHz in any Touchstone files you intend for use w/ PyBERT.
+
+## Why Miniconda?
+
+With the release of v4.1.0 we changed the [installation instructions](https://github.com/capn-freako/PyBERT/wiki/instant_gratification#installation-and-setup) to suggest _Miniconda_, instead of _Anaconda_.
+We did this for a few reasons:
+
+1. _Miniconda_ is a bare bones _Anaconda_ installation and takes up much less space on your hard drive.
+(It is also much easier to remove, should you decide to completely remove any traces of _Anaconda_ from your system.)
+
+1. _Miniconda_ allows the use of a new _dependency constraint solver_: `LibMamba`, which is amazingly fast compared to the old solver.
+You will notice a substantial reduction in PyBERT installation time, using this new solver.
+
+1. Some folks wishing to use _PyBERT_ at work have been blocked from doing so, due to the corporate IT policies of their employer, which often bar the installation of _Anaconda_.
+We hope to be able to persuade such IT folks that a _Miniconda_ installation is safe, due to its extremely small size, compared to _Anaconda_.
+
+    **Note:** If you would like assistance making this argument to your IT folks, please contact David Banas privately at: capn.freako@gmail.com .
