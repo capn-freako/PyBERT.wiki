@@ -8,6 +8,7 @@
 1. [Where can I find documentation of the source code and API?](#source-code-docs)
 1. [Why is performance so terrible when I import a Touchstone file with very low fmin?](#low-fmin-touchstone)
 1. [Why the move from _Anaconda_ to _Miniconda_ w/ the v4.1.0 release?](#why-miniconda)
+1. [Why the new `pybert-meta` package in release _v4.1.1_?](#why-pybert-meta)
 
 ## Why PyBERT?
 Serial communication links are becoming more ubiquitous in electronic system designs at an astonishing rate. Yet, few tools are available for the analysis of such links, and those that are tend to be fairly expensive, certainly beyond the financial means of the average student/hobbyist. I wanted to release a tool into the public domain, which would bring, at least, the fundamental concepts involved in serial communication link design to anyone wishing to explore them, regardless of financial means or professional access.
@@ -86,3 +87,7 @@ You will notice a substantial reduction in PyBERT installation time, using this 
 We hope to be able to persuade such IT folks that a _Miniconda_ installation is safe, due to its extremely small size, compared to _Anaconda_.
 
     **Note:** If you would like assistance making this argument to your IT folks, please contact David Banas privately at: capn.freako@gmail.com .
+
+## Why `pybert-meta`?
+
+This is required to support single-sourced versioning.
