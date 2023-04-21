@@ -8,6 +8,11 @@ In order to get PyBERT up and running on your machine _right now_, follow these 
 
 1. If you do not already have _Miniconda_ installed, [install the _Miniconda_ Python Distribution](https://docs.conda.io/en/latest/miniconda.html).
 
+    **Note:** It is _very_ important to select the "install just for me and do not require administrative privileges" option when installing _Miniconda_.
+
+    - Those of you having previously installed _PyBERT_ will notice a change here.
+To learn why we've changed these instructions from _Anaconda_ to _Miniconda_, see [this FAQ entry](https://github.com/capn-freako/PyBERT/wiki/pybert_faq#why-miniconda).
+
 1. After that completes, launch an appropriate command prompt shell with the `base` environment activated.
 
     How you run an "appropriate command prompt shell with the `base` environment activated" depends on both your platform and the options you selected during _Miniconda_ installation.
