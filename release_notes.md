@@ -2,6 +2,20 @@
 
 Release notes are given _incrementally_, relative to the previous release.
 
+## 4.1.1
+
+Implemented _single source_ versioning of both _PyBERT_/_PyIBIS-AMI_ and dependencies.
+
+**Note:** This is another "for developers only" build infrastructure maintenance release.
+There are no functional improvements from a user perspective.
+Non-developing users need not update.
+
+- Moved from `numpy x.x` to `numpy {{ numpy }}`, as per new best practice.
+
+- Reintroduced `qt >=5` host/run requirement, to correct previous erroneous deletion.
+
+- Cleaned up some redundant dependencies in `meta.yaml` files.
+
 ## 4.1.0
 
 Brought the _Conda_ build infrastructure up-to-date w/ current best practices.
