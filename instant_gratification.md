@@ -58,3 +58,7 @@ That said, _PyPi_ packages are uploaded and supported.
     (Someone snuck in and stole "PyBERT" while I was asleep at the switch and has been non-responsive to my requests to give it back. :( )
 
 1. Start the application with `pybert`.
+
+## Desktop Shortcut
+
+After installing PyBERT, you should be able to create a desktop shortcut directly to the application.  This will prevent you from opening up a shell and activating conda every time.  Navigate to your python install location.  With conda this was, `C:\Users\David\anaconda3\envs\pybert\Scripts`.   You should see a pybert executable in this folder.  Create a shortcut directly to that executable.  Additionally, you can update the "Start In" field so that the save/open menu and logs are saved in that new folder versus a default system folder.
