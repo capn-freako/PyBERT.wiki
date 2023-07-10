@@ -1,5 +1,7 @@
 # Installation and Setup
 
+## Conda (Suggested)
+
 **Note:** These instructions changed significantly with the release of version 4.1.0.
 
 **Note: The instructions for _Windows_/_Linux_/_MacOS_(old & new) are all the same.**
