@@ -1,5 +1,7 @@
 # _PyBERT_ Release Notes
 
+**Note:** For versions more recent than 4.1.1, please see the [_Releases_ page](https://github.com/capn-freako/PyBERT/releases).
+
 Release notes are given _incrementally_, relative to the previous release.
 
 ## 4.1.1
