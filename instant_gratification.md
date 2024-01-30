@@ -39,7 +39,7 @@ The telltale sign that you are correctly configured is seeing: `(base)` somewher
 
 1. Install _PyBERT_ into the environment, and test:
 
-    * `conda install -c dbanas -c defaults -c conda-forge -c labscript-suite pybert`
+    * `conda install -c dbanas -c conda-forge -c defaults --override-channels --channel-priority python=3.10 pybert=5`
     * `pybert`
 
 __Any trouble with above instructions, please send command prompt full window screen shot to: "David Banas <capn.freako@gmail.com>".__
