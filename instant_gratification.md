@@ -1,66 +1,28 @@
 # Installation and Setup
 
-## Conda (Suggested)
+**Note:** As of release v6 _PyBERT_ is now Pip-installable; no more Conda!
 
-**Note:** These instructions changed significantly with the release of version 4.1.0.
+## Quick Installation Steps (Try these first.)
 
-**Note: The instructions for _Windows_/_Linux_/_MacOS_(old & new) are all the same.**
+1. `python3 -m venv ~/.venv/pybert6`
+1. `source ~/.venv/pybert6/bin/activate` (Windows: `source ~/.venv/pybert6/Scripts/activate`)
+1. `pip install PipBERT`
+1. `pybert` (The warning messages may safely be ignored.)
 
-In order to get PyBERT up and running on your machine _right now_, follow these steps:
+## Windows Users Only (And only if the above doesn't work for you.)
 
-1. If you do not already have _Miniconda_ installed, [install the _Miniconda_ Python Distribution](https://docs.conda.io/en/latest/miniconda.html).
+1. `%PYTHON% -m venv %HOMEPATH%/.venv/pybert6`
+1. `%HOMEPATH%\.venv\pybert6\Scripts\activate.bat`
+1. `pip install PipBERT`
+1. `pybert` (The warning messages may safely be ignored.)
 
-    **Note:** It is _very_ important to select the "install just for me and do not require administrative privileges" option when installing _Miniconda_.
+## Fixing Broken _Chaco_ and/or _Enable_ Builds on Mac M1/M2 Machines Running Python 3.12
 
-    - Those of you having previously installed _PyBERT_ will notice a change here.
-To learn why we've changed these instructions from _Anaconda_ to _Miniconda_, see [this FAQ entry](https://github.com/capn-freako/PyBERT/wiki/pybert_faq#why-miniconda).
+If you're running Python 3.12 on a Mac M1/M2 machine and your installation fails trying to build either the _Chaco_ or the _Enable_ package then try these steps:
 
-1. After that completes, launch an appropriate command prompt shell with the `base` environment activated.
+1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/enable-6.1.0.dev0-cp312-cp312-macosx_12_0_arm64.whl`
+1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/chaco-6.0.0-cp312-cp312-macosx_12_0_arm64.whl`
+1. `pip install PipBERT`
+1. `pybert` (The warning messages may safely be ignored.)
 
-    How you run an "appropriate command prompt shell with the `base` environment activated" depends on both your platform and the options you selected during _Miniconda_ installation.
-The installer should have given you instructions on getting into this state, in its last few messages.
-The telltale sign that you are correctly configured is seeing: `(base)` somewhere in your command prompt prefix.
-
-1. Install and activate the new _LibMamba_ dependency constraint solver:
-    * `conda install conda-libmamba-solver`
-    * `conda config --set solver libmamba`
-
-    **Note:** It seems to be critical that you do this _first_, immediately after installing _Miniconda_ and _before_ installing anything else. (We don't know why.)
-
-1. Install `conda` build applications:
-    * `conda install conda-build`
-    * `conda install conda-verify`
-
-1. Create a custom Anaconda environment:
-    * `conda create -n pybert`
-
-1. Activate the environment:
-    * `conda activate pybert`
-
-1. Install _PyBERT_ into the environment, and test:
-
-    * `conda install -c dbanas -c conda-forge -c defaults --override-channels --channel-priority python=3.10 pybert=5`
-    * `pybert`
-
-__Any trouble with above instructions, please send command prompt full window screen shot to: "David Banas <capn.freako@gmail.com>".__
-
-## PyPi and Pip Support (Not Suggested)
-
-We **strongly encourage** you to follow the instructions above and use `conda` to install _PyBERT_.
-`conda` is able to install more performant libraries that are compiled specifically for your operating system while `pip` has to use a more generic option for some dependencies, resulting in poorer performance.
-That said, _PyPi_ packages are uploaded and supported.
-
-1. [Create a virtualenv and activate it](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments). `python -m venv --prompt pybert`
-
-1. Activate the new virtual environment: `source pybert/bin/activate`
-
-1. Install [_PyBERT_](https://pypi.org/project/PipBERT/) into the environment: `pip install PipBERT`
-
-    - **Note the new PyPi package name!**
-    (Someone snuck in and stole "PyBERT" while I was asleep at the switch and has been non-responsive to my requests to give it back. :( )
-
-1. Start the application with `pybert`.
-
-## Desktop Shortcut
-
-After installing PyBERT, you should be able to create a desktop shortcut directly to the application.  This will prevent you from opening up a shell and activating conda every time.  Navigate to your python install location.  With conda this was, `C:\Users\David\anaconda3\envs\pybert\Scripts`.   You should see a pybert executable in this folder.  Create a shortcut directly to that executable.  Additionally, you can update the "Start In" field so that the save/open menu and logs are saved in that new folder versus a default system folder.
+**Please:** If you find any of the above broken then let me know, by sending e-mail to: <capn.freako@gmail.com>, giving me the terminal output and your machine description, so that I can fix things for you. Thanks! :)
