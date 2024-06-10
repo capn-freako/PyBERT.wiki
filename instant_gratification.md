@@ -8,7 +8,7 @@
 
 **Note:** DO NOT SKIP THIS STEP! It protects your already installed system Python environment from corruption.
 
-1. `python3 -m venv ~/.venv/pybert6`
+1. `python3 -m venv ~/.venv/pybert6` (If this fails, try just "python".)
 1. `source ~/.venv/pybert6/bin/activate` (Windows: `source ~/.venv/pybert6/Scripts/activate`)
 
 ### Windows Users Only (And only if the above doesn't work for you.)
@@ -16,9 +16,12 @@
 1. `%PYTHON% -m venv %HOMEPATH%/.venv/pybert6`
 1. `%HOMEPATH%\.venv\pybert6\Scripts\activate.bat`
 
-## 2 - Customized Dependency Installation
+## 2 - Customized Dependency Installation _for Python 3.12 Users Only_
 
-Two of _PyBERT_'s dependencies: _Chaco_ and _Enable_ exhibit fragile building and installation, in the wild.
+**Note:** This section is for Python 3.12 users only.
+If you are running Python 3.9,10,11 then skip ahead to step 3.
+
+With Python 3.12, two of _PyBERT_'s dependencies: _Chaco_ and _Enable_ exhibit fragile building and installation, in the wild.
 So, I have built known working versions of these, for your convenience.
 
 ### Windows
