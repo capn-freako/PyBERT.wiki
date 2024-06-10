@@ -2,26 +2,39 @@
 
 **Note:** As of release v6 _PyBERT_ is now Pip-installable; no more Conda!
 
-## Quick Installation Steps (Try these first.)
+**Note:** The older Macs w/ Intel silicon are no longer supported.
+
+## 1 - Python Virtual Environment Creation and Activation
+
+**Note:** DO NOT SKIP THIS STEP! It protects your already installed system Python environment from corruption.
 
 1. `python3 -m venv ~/.venv/pybert6`
 1. `source ~/.venv/pybert6/bin/activate` (Windows: `source ~/.venv/pybert6/Scripts/activate`)
-1. `pip install PipBERT`
-1. `pybert` (The warning messages may safely be ignored.)
 
-## Windows Users Only (And only if the above doesn't work for you.)
+### Windows Users Only (And only if the above doesn't work for you.)
 
 1. `%PYTHON% -m venv %HOMEPATH%/.venv/pybert6`
 1. `%HOMEPATH%\.venv\pybert6\Scripts\activate.bat`
-1. `pip install PipBERT`
-1. `pybert` (The warning messages may safely be ignored.)
 
-## Fixing Broken _Chaco_ and/or _Enable_ Builds on Mac M1/M2 Machines Running Python 3.12
+## 2 - Customized Dependency Installation
 
-If you're running Python 3.12 on a Mac M1/M2 machine and your installation fails trying to build either the _Chaco_ or the _Enable_ package then try these steps:
+Two of _PyBERT_'s dependencies: _Chaco_ and _Enable_ exhibit fragile building and installation, in the wild.
+So, I have built known working versions of these, for your convenience.
+
+### Windows
+
+1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/enable-6.1.0.dev0-cp312-cp312-win_amd64.whl`
+1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/chaco-6.0.0-cp312-cp312-win_amd64.whl`
+
+### Mac M1/M2 (Mac Intel is no longer suppported.)
 
 1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/enable-6.1.0.dev0-cp312-cp312-macosx_12_0_arm64.whl`
 1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/chaco-6.0.0-cp312-cp312-macosx_12_0_arm64.whl`
+
+### Linux
+
+## 3 - PyBERT Installation and Testing
+
 1. `pip install PipBERT`
 1. `pybert` (The warning messages may safely be ignored.)
 
