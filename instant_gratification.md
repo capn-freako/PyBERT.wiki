@@ -36,6 +36,8 @@ So, I have built known working versions of these, for your convenience.
 
 ### Linux
 
+(Python 3.12 is not yet available for Ubuntu 22.04.)
+
 ## 3 - PyBERT Installation and Testing
 
 1. `pip install PipBERT`
