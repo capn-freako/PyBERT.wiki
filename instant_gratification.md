@@ -9,7 +9,7 @@
 **Note:** DO NOT SKIP THIS STEP! It protects your already installed system Python environment from corruption.
 
 1. `python3 -m venv ~/.venv/pybert6` (If this fails, try just "python".)
-1. `source ~/.venv/pybert6/bin/activate` (Windows: `source ~/.venv/pybert6/Scripts/activate`)
+1. `source ~/.venv/pybert6/bin/activate` (Windows: `source ~\.venv\pybert6\Scripts\activate`)
 
 ### Windows Users Only (And only if the above doesn't work for you.)
 
