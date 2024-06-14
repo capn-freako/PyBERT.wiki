@@ -1,51 +1,34 @@
 # Developer Installation Instructions
 
-**WARNING:** In progress!
+**NOTE:** These instructions changed dramatically with the release of PyBERT v6, because PyBERT is now Pip-installable; no more Conda! :)
 
-**Note:** These instructions are for _developers_ only!
+**NOTE:** These instructions are for _developers_ only!
 If you are a user, who does not intend to modify the PyBERT source code, back up and choose _Instant Gratification_, instead.
 
-**Note:** You may also wish to follow these instructions if you want to test the code in an unreleased development branch to, for instance, provide feedback to the developers.
+**NOTE:** You may also wish to follow these instructions if you want to test the code in an unreleased development branch to, for instance, provide feedback to the developers.
 
-**Note:** I'm assuming you're working at a _Bash_, or _Sh_, prompt. If you're using _Csh_, please, make the necessary translations to the following commands.
+**NOTE:** I'm assuming you're working at a _Bash_, or _Sh_, prompt. If you're using _Csh_, please, make the necessary translations to the following commands.
 
 ## Installing PyBERT in _Development_ mode.
 
 If you wish to install PyBERT in a way that allows you to see immediate feedback to any changes you make to the PyBERT source code, follow these steps:
 
-1. If you do not already have _Miniconda_ installed, [install the _Miniconda_ Python Distribution](https://docs.conda.io/en/latest/miniconda.html).
+**CAUTION:** Do NOT skip step #1!
+It provides protection to your pre-existing, system Python installation.
+By doing your PyBERT development work inside a new virtual Python environment intended only for that purpose, you will prevent damage to your system Python environment.
 
-    **Note:** It is _very_ important to select the "install just for me and do not require administrative privileges" option when installing _Miniconda_.
+**NOTE:** Your new virtual environment will be set up to use whichever version of Python you run when you create it.
 
-    - Those of you having previously installed _PyBERT_ will notice a change here.
-To learn why we've changed these instructions from _Anaconda_ to _Miniconda_, see [this FAQ entry](https://github.com/capn-freako/PyBERT/wiki/pybert_faq#why-miniconda).
+1. Create and activate a custom virtual environment for _PyBERT_ development:
 
-1. After that completes, launch an appropriate command prompt shell with the `base` environment activated.
+    * `python3 -m venv ~/.venv/pybert-dev` (If that fails, try just "python".)
+    * `source ~/.venv/pybert-dev/bin/activate` (_Windows_ users: `source ~\.venv\pybert-dev\Scripts\activate`)
 
-    How you run an "appropriate command prompt shell with the `base` environment activated" depends on both your platform and the options you selected during _Miniconda_ installation.
-The installer should have given you instructions on getting into this state, in its last few messages.
-The telltale sign that you are correctly configured is seeing: `(base)` somewhere in your command prompt prefix.
+    **NOTE:** At this point, you should see `(pybert-dev)` in your prompt.
 
-1. Install and activate the new _LibMamba_ dependency constraint solver:
-    * `conda install conda-libmamba-solver`
-    * `conda config --set solver libmamba`
+1. Install _PyBERT_ and its dependencies into the new environment:
 
-    **Note:** It seems to be critical that you do this _first_, immediately after installing _Miniconda_ and _before_ installing anything else. (We don't know why.)
-
-1. Create and activate a custom Anaconda environment for _PyBERT_ development:
-
-    * `conda create -n pybert-dev`
-    * `conda activate pybert-dev`
-
-    **Note:** At this point, you should see that `(base)` has been replaced by `(pybert-dev)` in your prompt.
-
-1. Install Python 3.10 into the new environment:
-
-    * `conda install -c conda-forge -c defaults python=3.10`
-
-1. Install _PyBERT_'s dependencies into the new environment:
-
-    * `conda install -c dbanas -c conda-forge -c defaults --only-deps pybert=5`
+    * `pip install PipBERT` (Note the package name: _Pip_ BERT!)
 
 1. Fork/clone the PyBERT GitHub repository to your machine.
 
@@ -66,7 +49,7 @@ However, note that you won't be able to push any changes you make to the Python 
 
 1. Move into the newly created `PyBERT/` directory and install _PyBERT_ in "development" mode:
 
-    `conda develop src/`
+    `pip install -e .`
 
 1. If you wish to develop on something other than the main branch then check it out:
 
@@ -81,15 +64,14 @@ However, note that you won't be able to push any changes you make to the Python 
 You are now ready to begin changing the PyBERT source code and testing those changes.
 Of course, you must quit and restart PyBERT, after making a source code change, in order to see its effects.
 
-## Installing PyAMI in _Development_ mode.
+## Installing PyIBIS-AMI in _Development_ mode.
 
-If you also wish to install _PyAMI_ in development mode, enter the following commands from the same command prompt and from within the `PyBERT/` directory:
+If you also wish to install _PyIBIS-AMI_ in development mode, enter the following commands from the same command prompt and from within the `PyBERT/` directory:
 
 1. `git submodule update --init PyAMI/`
-1. `conda uninstall --force pyibis-ami`
-1. `conda develop ./PyAMI/`
+1. `pip install -e ./PyAMI/`
 1. `python -c "import pyibisami as dut; print(dut.__file__)"`
 
 In response to the last command, you should see something like:
 
-`C:\Users\capnf\Documents\GitHub\PyBERT\PyAMI\pyibisami\__init__.py`
+`<path to PyBERT project>/PyAMI/pyibisami/__init__.py`
