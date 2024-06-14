@@ -1,16 +1,44 @@
-[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/version.svg)](https://anaconda.org/dbanas/pybert)
-[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/license.svg)](https://anaconda.org/dbanas/pybert)
-[![Anaconda-Server Badge](https://anaconda.org/dbanas/pybert/badges/downloads.svg)](https://anaconda.org/dbanas/pybert)
+[![PyPI Badge](https://img.shields.io/pypi/dm/PipBERT)](https://pypi.org/project/PipBERT/)
+[![GitHub Badge](https://img.shields.io/github/stars/capn-freako/PyBERT)](https://github.com/capn-freako/PyBERT)
+[![GitHub Badge](https://img.shields.io/github/forks/capn-freako/PyBERT)](https://github.com/capn-freako/PyBERT)
+[![GitHub Badge](https://img.shields.io/github/license/capn-freako/PyBERT)](https://github.com/capn-freako/PyBERT/blob/master/LICENSE)
 
 Welcome to the PyBERT wiki!
 
 ![Head Shot Collage](img/collage.jpg)
 
-**NEW: [v5.1.0 released](https://github.com/capn-freako/PyBERT/releases/tag/5.1.0), which implements dual-Dirac based Pj/Rj jitter separation and brings the GUI machinery up-to-date with the latest release of the _Chaco_ / _Enable_ packages (v6.0.0).**
+**NEW: [v6.1 released](https://github.com/capn-freako/PyBERT/releases/tag/6.1.4)**  
+This release includes:
 
-**Note:** This is _not_ another "for developers only" release with no functional changes.
-This one's for _everyone_.
-(Sorry, we know it's been a while.)
+- _Pip_ installable!
+
+    - _Anaconda_ / _MiniConda_ are no longer required to install and run PyBERT. :)
+
+- A completely re-tooled linear EQ optimizer.
+
+    - The optimizer now does an exhaustive sweep, according to granularities set by the user, just like COM.
+    - Optimizer performance has been dramatically improved.
+
+- Expanded Tx de-emphasis (6 taps).
+
+- Expanded Rx DFE (20 taps).
+
+- Direct manual control over frequency domain processing, via: `fmax` and `fstep`.
+
+- User control over S-parameter channel file _windowing_ and _port number correction_.
+
+- Support for Python 3.9, 10, 11, and 12.
+
+- Improved development infrastructure.
+
+    - Now, exclusively `make` driven.
+    (Try just `make` for a list of targets.)
+
+**Note:** With this release, we are dropping support for:
+
+- Python 3.8 and earlier.
+
+- Intel-based Macs.
 
 [PyBERT](https://pypi.python.org/pypi/PyBERT) is a serial communication link [bit error rate tester (BERT)](http://en.wikipedia.org/wiki/Bit_error_rate#Bit_error_rate_tester) simulator with a graphical user interface (GUI), written in [Python](https://www.python.org) and making use of the [Enthought Traits/UI](http://code.enthought.com/projects/traits_ui/) packages. It is intended to give students, hobbyists, and curious engineers the ability to play with [serial communication](http://en.wikipedia.org/wiki/Serial_communication) link design concepts. It is _not_ intended as a mission critical tool for use by professional serial communication link designers. There are much better tools available for that purpose.
 
