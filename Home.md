@@ -7,7 +7,7 @@ Welcome to the PyBERT wiki!
 
 ![Head Shot Collage](img/collage.jpg)
 
-**NEW: [v6.1 released](https://github.com/capn-freako/PyBERT/releases/tag/6.1.4)**  
+**NEW: [v6.1 released](https://github.com/capn-freako/PyBERT/releases/tag/v6.1.4)**  
 This release includes:
 
 - _Pip_ installable!
