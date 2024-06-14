@@ -9,6 +9,9 @@ If you are a user, who does not intend to modify the PyBERT source code, back up
 
 **NOTE:** I'm assuming you're working at a _Bash_, or _Sh_, prompt. If you're using _Csh_, please, make the necessary translations to the following commands.
 
+**NOTE:** The new development infrastructure is exclusively `make` driven.
+Enter just `make` without arguments, to see all available targets with descriptions.
+
 ## Installing PyBERT in _Development_ mode.
 
 If you wish to install PyBERT in a way that allows you to see immediate feedback to any changes you make to the PyBERT source code, follow these steps:
@@ -60,6 +63,8 @@ However, note that you won't be able to push any changes you make to the Python 
     `python -m pybert`
 
     You should see the usual PyBERT GUI application appear on your screen.
+
+1. Enter the command: `make`, without any arguments, to see a list of targets available to you.
 
 You are now ready to begin changing the PyBERT source code and testing those changes.
 Of course, you must quit and restart PyBERT, after making a source code change, in order to see its effects.
