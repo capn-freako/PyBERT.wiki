@@ -7,34 +7,11 @@ Welcome to the PyBERT wiki!
 
 ![Head Shot Collage](img/collage.jpg)
 
-**NEW: [v6.1 released](https://github.com/capn-freako/PyBERT/releases/tag/v6.1.4)**  
-This release includes:
+**NEW: [v6.2.1 released](https://github.com/capn-freako/PyBERT/releases/tag/v6.2.1)**  
 
-- _Pip_ installable!
+This release fixes user-defined channel impulse response length setting and makes substantial improvements to IBIS-AMI `GetWave()` processing.
 
-    - _Anaconda_ / _MiniConda_ are no longer required to install and run PyBERT. :)
-
-- A completely re-tooled linear EQ optimizer.
-
-    - The optimizer now does an exhaustive sweep, according to granularities set by the user, just like COM.
-    - Optimizer performance has been dramatically improved.
-
-- Expanded Tx de-emphasis (6 taps).
-
-- Expanded Rx DFE (20 taps).
-
-- Direct manual control over frequency domain processing, via: `fmax` and `fstep`.
-
-- User control over S-parameter channel file _windowing_ and _port number correction_.
-
-- Support for Python 3.9, 10, 11, and 12.
-
-- Improved development infrastructure.
-
-    - Now, exclusively `make` driven.
-    (Try just `make` for a list of targets.)
-
-**Note:** With this release, we are dropping support for:
+**Note:** As with the previous release, the following are no longer supported:
 
 - Python 3.8 and earlier.
 
