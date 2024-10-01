@@ -1,36 +1,46 @@
 # Installation and Setup
 
-**Note: The instructions for _Windows_/_Linux_/_MacOS_ are all the same.**
+**Note:** As of release v6 _PyBERT_ is now Pip-installable; no more Conda!
 
-In order to get PyBERT up and running on your machine:
+**Note:** The older Macs w/ Intel silicon are no longer supported.
 
-1. If you do not already have anaconda installed, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
-1. After that completes, launch the _Anaconda Command Prompt_ application.  See [Anaconda's Getting Started](https://docs.anaconda.com/anaconda/user-guide/getting-started/#cli-hello) for more detail.  **Note: Do NOT use the Windows command prompt!**
+## 1 - Python Virtual Environment Creation and Activation
 
-1. Create a custom Anaconda environment:
-    * `conda create -n pybert`
+**Note:** DO NOT SKIP THIS STEP! It protects your already installed system Python environment from corruption.
 
-1. Activate the environment:
-    * `conda activate pybert`
+1. `python3 -m venv ~/.venv/pybert6` (If this fails, try just "python".)
+1. `source ~/.venv/pybert6/bin/activate` (Windows: `source ~\.venv\pybert6\Scripts\activate`)
 
-1. Install _PyBERT_ into the environment, and test:
+### Windows Users Only (And only if the above doesn't work for you.)
 
-    * `conda install -c dbanas -c defaults -c conda-forge pybert`
-    * `pybert`
+1. `%PYTHON% -m venv %HOMEPATH%/.venv/pybert6`
+1. `%HOMEPATH%\.venv\pybert6\Scripts\activate.bat`
 
-__Any trouble with above instructions, please send Anaconda command prompt full window screen shot to: "David Banas <capn.freako@gmail.com>".__
+## 2 - Customized Dependency Installation _for Python 3.12 Users Only_
 
-## PyPi and Pip Support (Not Suggested)
+**Note:** This section is for Python 3.12 users only.
+If you are running Python 3.9,10,11 then skip ahead to step 3.
 
-It is **highly encouraged** that you follow the instructions above and use conda to install the application.  Conda is able to install more performant libraries that are compiled specifically for your operating system while pypi has to use a more generic option for some dependencies.  That said pypi packages are uploaded and supported.
+With Python 3.12, two of _PyBERT_'s dependencies: _Chaco_ and _Enable_ exhibit fragile building and installation, in the wild.
+So, I have built known working versions of these, for your convenience.
 
-1. [Create a virtualenv and activate it](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments). `python -m venv --prompt pybert`
+### Windows
 
-1. Activate the new virtual environment: `source pybert/bin/activate`
+1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/enable-6.1.0.dev0-cp312-cp312-win_amd64.whl`
+1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/chaco-6.0.0-cp312-cp312-win_amd64.whl`
 
-1. Install [_PyBERT_](https://pypi.org/project/PipBERT/) into the environment: `pip install PipBERT`
+### Mac M1/M2 (Mac Intel is no longer suppported.)
 
-    - **Note the new PyPi package name!**
-    (Someone snuck in and stole "PyBERT" while I was asleep at the switch and has been non-responsive to my requests to give it back. :( )
+1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/enable-6.1.0.dev0-cp312-cp312-macosx_12_0_arm64.whl`
+1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/chaco-6.0.0-cp312-cp312-macosx_12_0_arm64.whl`
 
-1. Start the application with `pybert`.
+### Linux
+
+(Python 3.12 is not yet available for Ubuntu 22.04.)
+
+## 3 - PyBERT Installation and Testing
+
+1. `pip install PipBERT`
+1. `pybert` (The warning messages may safely be ignored.)
+
+**Please:** If you find any of the above broken then let me know, by sending e-mail to: <capn.freako@gmail.com>, giving me the terminal output and your machine description, so that I can fix things for you. Thanks! :)

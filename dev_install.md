@@ -1,26 +1,37 @@
 # Developer Installation Instructions
 
-**WARNING:** In progress!
+**NOTE:** These instructions changed dramatically with the release of PyBERT v6, because PyBERT is now Pip-installable; no more Conda! :)
 
-**Note:** These instructions are for _developers_ only!
+**NOTE:** These instructions are for _developers_ only!
 If you are a user, who does not intend to modify the PyBERT source code, back up and choose _Instant Gratification_, instead.
 
-**Note:** I'm assuming you're working at a _Bash_, or _Sh_, prompt. If you're using _Csh_, please, make the necessary translations to the following commands.
+**NOTE:** You may also wish to follow these instructions if you want to test the code in an unreleased development branch to, for instance, provide feedback to the developers.
+
+**NOTE:** I'm assuming you're working at a _Bash_, or _Sh_, prompt. If you're using _Csh_, please, make the necessary translations to the following commands.
+
+**NOTE:** The new development infrastructure is exclusively `make` driven.
+Enter just `make` without arguments, to see all available targets with descriptions.
 
 ## Installing PyBERT in _Development_ mode.
 
 If you wish to install PyBERT in a way that allows you to see immediate feedback to any changes you make to the PyBERT source code, follow these steps:
 
-1. If you haven't already, [install the Anaconda Python Distribution](https://www.anaconda.com/download/).  
-**Note: Select Python v3.x 64 bit.**
+**CAUTION:** Do NOT skip step #1!
+It provides protection to your pre-existing, system Python installation.
+By doing your PyBERT development work inside a new virtual Python environment intended only for that purpose, you will prevent damage to your system Python environment.
 
-1. Launch the *Anaconda Command Prompt* and create and activate a custom Anaconda environment:
-    * `conda create -n pybert-dev`
-    * `conda activate pybert-dev`
+**NOTE:** Your new virtual environment will be set up to use whichever version of Python you run when you create it.
 
-1. Install _PyBERT_'s dependencies into the new environment:
+1. Create and activate a custom virtual environment for _PyBERT_ development:
 
-    * `conda install -c dbanas -c defaults -c conda-forge --only-deps pybert`
+    * `python3 -m venv ~/.venv/pybert-dev` (If that fails, try just "python".)
+    * `source ~/.venv/pybert-dev/bin/activate` (_Windows_ users: `source ~\.venv\pybert-dev\Scripts\activate`)
+
+    **NOTE:** At this point, you should see `(pybert-dev)` in your prompt.
+
+1. Install _PyBERT_ and its dependencies into the new environment:
+
+    * `pip install PipBERT` (Note the package name: _Pip_ BERT!)
 
 1. Fork/clone the PyBERT GitHub repository to your machine.
 
@@ -36,28 +47,36 @@ If you wish to install PyBERT in a way that allows you to see immediate feedback
 
         `git clone <PASTE>`
 
-1. From the same Anaconda command prompt you used, above, to create and activate the _pybert-dev_ environment, move into the newly created _PyBERT_ directory and execute the command:
+    **Note:** If you don't wish to create your own fork of the _PyBERT_ project, you may just clone mine.
+However, note that you won't be able to push any changes you make to the Python source code back up to _GitHub_!
 
-    `conda develop .`
+1. Move into the newly created `PyBERT/` directory and install _PyBERT_ in "development" mode:
 
-1. Test your new development mode installation of PyBERT, by executing the following command:
+    `pip install -e .`
+
+1. If you wish to develop on something other than the main branch then check it out:
+
+    `git checkout <branch>`
+
+1. Test your new development mode installation of _PyBERT_, by executing the following command:
 
     `python -m pybert`
 
     You should see the usual PyBERT GUI application appear on your screen.
 
+1. Enter the command: `make`, without any arguments, to see a list of targets available to you.
+
 You are now ready to begin changing the PyBERT source code and testing those changes.
 Of course, you must quit and restart PyBERT, after making a source code change, in order to see its effects.
 
-## Installing PyAMI in _Development_ mode.
+## Installing PyIBIS-AMI in _Development_ mode.
 
-If you also wish to install _PyAMI_ in development mode, enter the following commands from the same _Anaconda Command Prompt_ from within the _PyBERT_ directory:
+If you also wish to install _PyIBIS-AMI_ in development mode, enter the following commands from the same command prompt and from within the `PyBERT/` directory:
 
 1. `git submodule update --init PyAMI/`
-1. `conda uninstall --force pyibis-ami`
-1. `conda develop ./PyAMI/`
+1. `pip install -e ./PyAMI/`
 1. `python -c "import pyibisami as dut; print(dut.__file__)"`
 
 In response to the last command, you should see something like:
 
-`C:\Users\capnf\Documents\GitHub\PyBERT\PyAMI\pyibisami\__init__.py`
+`<path to PyBERT project>/PyAMI/pyibisami/__init__.py`
