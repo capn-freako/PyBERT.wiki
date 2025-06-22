@@ -21,7 +21,7 @@ This release fixes user-defined channel impulse response length setting and make
 
 ## Wiki Contents
 * [Instant Gratification](instant_gratification)
-* [Developer Installation Instructions](dev_install)
+* [Developer Instructions](Developer_Instructions)
 * [FAQ](pybert_faq)
 * [Source Code](https://github.com/capn-freako/PyBERT)
 * [Performance by Platform](performance)
