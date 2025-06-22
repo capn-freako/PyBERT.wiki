@@ -1,9 +1,3 @@
----
-format: markdown
-toc: yes
-title: PyBERT Developer Instructions
-...
-
 # Cautionary Notes
 
 1. These instructions changed dramatically with the release of PyBERT v6, because PyBERT is now Pip-installable; no more Conda! :)
