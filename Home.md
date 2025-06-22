@@ -7,13 +7,13 @@ Welcome to the PyBERT wiki!
 
 ![Head Shot Collage](img/collage.jpg)
 
-**NEW: [v6.2.1 released](https://github.com/capn-freako/PyBERT/releases/tag/v6.2.1)**  
+**NEW: [v8.1.0 released](https://github.com/capn-freako/PyBERT/releases/tag/v8.1.0)**  
 
-This release fixes user-defined channel impulse response length setting and makes substantial improvements to IBIS-AMI `GetWave()` processing.
+This release adds a Viterbi decoder to the native PyBERT Rx model.
 
 **Note:** As with the previous release, the following are no longer supported:
 
-- Python 3.8 and earlier.
+- Python 3.9 and earlier.
 
 - Intel-based Macs.
 
