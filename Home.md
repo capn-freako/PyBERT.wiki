@@ -7,10 +7,10 @@ Welcome to the PyBERT wiki!
 
 ![Head Shot Collage](img/collage.jpg)
 
-**NEW: [v8.1.1 released](https://github.com/capn-freako/PyBERT/releases/tag/v8.1.1)**  
+**NEW: [v9.1.2 released](https://github.com/capn-freako/PyBERT/releases/tag/v9.1.2)**  
 
-This release fixes a bug in the new Viterbi decoder.
-(Thank you, David Patterson!)
+This release adds an Rx FFE and MMSE-based EQ optimization.
+The intent with this release is to pave the way for a native Rx model compliant to the coming advancement to the Ethernet standard embodied in P802.3dj, expected to be ratified sometime next year.
 
 **Note:** As with the previous release, the following are no longer supported:
 
