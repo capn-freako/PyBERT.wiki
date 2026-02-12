@@ -16,29 +16,9 @@
 1. `%PYTHON% -m venv %HOMEPATH%/.venv/pybert6`
 1. `%HOMEPATH%\.venv\pybert6\Scripts\activate.bat`
 
-## 2 - Customized Dependency Installation _for Python 3.12 Users Only_
+## 2 - PyBERT Installation and Testing
 
-**Note:** This section is for Python 3.12 users only.
-If you are running Python 3.10,11 then skip ahead to step 3.
-
-With Python 3.12, one of _PyBERT_'s dependencies: _Chaco_, exhibits fragile building and installation in the wild.
-So, I have built known working versions of it, for your convenience.
-
-### Windows
-
-1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/chaco-6.0.0-cp312-cp312-win_amd64.whl`
-
-### Mac M1/M2 (Mac Intel is no longer supported.)
-
-1. `pip install https://github.com/capn-freako/PyBERT/raw/master/deps/chaco-6.0.0-cp312-cp312-macosx_12_0_arm64.whl`
-
-### Linux
-
-(Python 3.12 is not yet available for Ubuntu 22.04.)
-
-## 3 - PyBERT Installation and Testing
-
-1. `pip install PipBERT`
+1. `pip install pipbert`
 1. `pybert` (The warning messages may safely be ignored.)
 
 **Please:** If you find any of the above broken then let me know, by sending e-mail to: <capn.freako@gmail.com>, giving me the terminal output and your machine description, so that I can fix things for you. Thanks! :)
