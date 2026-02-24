@@ -8,13 +8,15 @@
 
 **Note:** DO NOT SKIP THIS STEP! It protects your already installed system Python environment from corruption.
 
-1. `python3 -m venv ~/.venv/pybert6` (If this fails, try just "python".)
-1. `source ~/.venv/pybert6/bin/activate` (Windows: `source ~\.venv\pybert6\Scripts\activate`)
+### Windows CMD/PowerShell Users Only
 
-### Windows Users Only (And only if the above doesn't work for you.)
+1. `%PYTHON% -m venv %HOMEPATH%/.venv/pybert`
+1. `%HOMEPATH%\.venv\pybert\Scripts\activate.bat`
 
-1. `%PYTHON% -m venv %HOMEPATH%/.venv/pybert6`
-1. `%HOMEPATH%\.venv\pybert6\Scripts\activate.bat`
+### Everyone else, including Windows users running _Git Bash_
+
+1. `python3 -m venv ~/.venv/pybert` (If this fails, try just "python".)
+1. `source ~/.venv/pybert/bin/activate` (Windows: `source ~\.venv\pybert\Scripts\activate`)
 
 ## 2 - PyBERT Installation and Testing
 
